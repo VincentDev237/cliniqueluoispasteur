@@ -14,7 +14,7 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-balance">
-              Bienvenue à La Clinique Louis Pasteur
+              Bienvenue à La Clinique Louis Pasteur de Boko
             </h1>
             <p className="text-lg md:text-xl mb-8 text-blue-100 text-pretty">
               Votre centre médical de référence pour des soins complets et professionnels. Nous vous accueillons avec dévouement et expertise.

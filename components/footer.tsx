@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* About Section */}
           <div>
-            <h3 className="font-bold text-lg mb-4">La Clinique Louis Pasteur</h3>
+            <h3 className="font-bold text-lg mb-4">La Clinique Louis Pasteur de Boko</h3>
             <p className="text-sm text-blue-100">
               Votre partenaire de confiance pour tous vos besoins médicaux et de santé.
             </p>
@@ -42,11 +42,11 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2">
                 <Phone size={18} className="mt-0.5 flex-shrink-0" />
-                <span>(+237) 6 99 99 99 99</span>
+                <span>(+237) 674 517 410 / 699 869 159 </span>
               </li>
               <li className="flex items-start gap-2">
                 <Mail size={18} className="mt-0.5 flex-shrink-0" />
-                <span>info@clinique-louis-pasteur.cm</span>
+                <span>cliniquelouispasteur_boko@yahoo.fr</span>
               </li>
             </ul>
           </div>
@@ -68,12 +68,12 @@ export function Footer() {
 
         {/* Bottom Section */}
         <div className="border-t border-blue-400 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
-          <p>&copy; 2024 La Clinique Louis Pasteur. Tous droits réservés.</p>
+          <p>&copy; 2024 La Clinique Louis Pasteur de Boko. Tous droits réservés.</p>
           <div className="flex gap-4 mt-4 md:mt-0">
-            <Link href="#" className="hover:text-blue-200 transition-colors">
+            <Link href="/mention-legale" className="hover:text-blue-200 transition-colors">
               Mentions Légales
             </Link>
-            <Link href="#" className="hover:text-blue-200 transition-colors">
+            <Link href="/politique-de-confidentialite" className="hover:text-blue-200 transition-colors">
               Politique de Confidentialité
             </Link>
           </div>

@@ -11,7 +11,6 @@ export function Header() {
     { label: 'Accueil', href: '/' },
     { label: 'À Propos', href: '/a-propos' },
     { label: 'Nos Services', href: '/services' },
-    { label: 'Nous Contacter', href: '/contact' },
   ]
 
   return (
@@ -23,7 +22,7 @@ export function Header() {
           </div>
           <div className="hidden sm:block">
             <p className="font-bold text-primary text-sm">La Clinique</p>
-            <p className="text-xs text-muted-foreground">Louis Pasteur</p>
+            <p className="text-xs text-muted-foreground">Louis Pasteur de Boko</p>
           </div>
         </Link>
 

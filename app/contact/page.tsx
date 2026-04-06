@@ -120,14 +120,14 @@ export default function ContactPage() {
                       <Phone className="mt-0.5 text-primary" size={18} />
                       <div>
                         <p className="font-medium text-foreground">Téléphone</p>
-                        <p className="text-muted-foreground">(+237) 6 99 99 99 99</p>
+                        <p className="text-muted-foreground">(+237) 674 517 410 / 699 869 159 </p>
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
                       <Mail className="mt-0.5 text-primary" size={18} />
                       <div>
                         <p className="font-medium text-foreground">Email</p>
-                        <p className="text-muted-foreground">info@clinique-louis-pasteur.cm</p>
+                        <p className="text-muted-foreground">cliniquelouispasteur_boko@yahoo.fr</p>
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
@@ -142,7 +142,7 @@ export default function ContactPage() {
                       <MapPin className="mt-0.5 text-primary" size={18} />
                       <div>
                         <p className="font-medium text-foreground">Adresse</p>
-                        <p className="text-muted-foreground">BOKO PLATEAU, CAMEROUN</p>
+                        <p className="text-muted-foreground">Tradex BOKO lieu dit Carrefour St Tropez, Douala</p>
                       </div>
                     </li>
                   </ul>
