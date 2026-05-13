@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/*.json$'],
     },
-    sitemap: 'https://louispasteur-boko.com/sitemap.xml',
+    sitemap: 'https://www.clinique-louis-pasteur-de-boko.com/sitemap.xml',
   }
 }
