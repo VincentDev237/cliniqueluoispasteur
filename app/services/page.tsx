@@ -1,7 +1,18 @@
+import { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { ServicesGrid } from '@/components/services-grid'
 import { Eye, Microscope, Smile, Stethoscope, Zap, Heart, Dumbbell, Users, Clock, MapPin } from 'lucide-react'
+
+export const metadata: Metadata = {
+  title: 'Nos Services Médicaux - Clinique Louis Pasteur Boko',
+  description: 'Découvrez tous nos services : Ophtalmologie, Cabinet Dentaire, Laboratoire, Échographie, Kinésithérapie, Maternité et bien d\'autres spécialités médicales.',
+  keywords: ['services médicaux', 'ophtalmologie', 'dentiste', 'laboratoire', 'échographie', 'kinésithérapie', 'Boko'],
+  openGraph: {
+    title: 'Nos Services Médicaux - Clinique Louis Pasteur',
+    description: 'Consultez tous nos services médicaux spécialisés et professionnels',
+  },
+}
 
 const serviceDetails = [
   {

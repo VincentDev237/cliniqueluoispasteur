@@ -1,6 +1,17 @@
+import { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { Award, Users, Clock, Heart } from 'lucide-react'
+
+export const metadata: Metadata = {
+  title: 'À Propos - Clinique Louis Pasteur Boko',
+  description: 'Découvrez l\'histoire, la mission et les valeurs de la Clinique Louis Pasteur. Une équipe médicale professionnelle et dévouée depuis des années.',
+  keywords: ['à propos', 'clinique', 'équipe médicale', 'professionnels', 'histoire'],
+  openGraph: {
+    title: 'À Propos - Clinique Louis Pasteur',
+    description: 'Notre histoire, notre équipe et notre engagement envers votre santé',
+  },
+}
 
 export default function About() {
   return (

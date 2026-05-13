@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Désactiver l'indexation des pages inutiles
+Disallow: /api/
+Disallow: /*.json$
+
+# Sitemap
+Sitemap: https://louispasteur-boko.com/sitemap.xml

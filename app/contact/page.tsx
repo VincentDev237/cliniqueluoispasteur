@@ -1,6 +1,17 @@
+import { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { Mail, Phone, Clock, MapPin } from 'lucide-react'
+
+export const metadata: Metadata = {
+  title: 'Nous Contacter - Clinique Louis Pasteur Boko',
+  description: 'Contactez la Clinique Louis Pasteur Boko : numéro de téléphone, email, adresse. Prenez rendez-vous facilement.',
+  keywords: ['contact', 'clinique', 'téléphone', 'rendez-vous', 'adresse'],
+  openGraph: {
+    title: 'Nous Contacter - Clinique Louis Pasteur',
+    description: 'Contactez-nous pour prendre rendez-vous ou obtenir des informations',
+  },
+}
 
 export default function ContactPage() {
   return (
