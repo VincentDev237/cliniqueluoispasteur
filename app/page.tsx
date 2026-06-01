@@ -1,6 +1,7 @@
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { ServicesGrid } from '@/components/services-grid'
+import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
 
@@ -29,6 +30,51 @@ export default function Home() {
               <button className="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-bold hover:bg-white hover:text-primary transition-colors w-fit">
                 Prendre rendez-vous
               </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Clinic Showcase */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold mb-6 text-foreground">
+                Notre Clinique
+              </h2>
+              <p className="text-lg text-muted-foreground mb-4 leading-relaxed">
+                La Clinique Louis Pasteur de Boko est un établissement médical moderne conçu pour offrir un environnement accueillant et professionnel à tous nos patients.
+              </p>
+              <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+                Avec des locaux spacieux, des équipements dernière génération et une équipe dévouée, nous nous engageons à fournir les meilleurs soins possibles.
+              </p>
+              <Link
+                href="/a-propos"
+                className="inline-flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-primary/90 transition-colors"
+              >
+                Découvrir notre clinique <ArrowRight size={20} />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="relative h-80 md:h-96 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                <Image
+                  src="/LP10.png"
+                  alt="Clinique Louis Pasteur - Vue 1"
+                  fill
+                  className="object-contain hover:scale-105 transition-transform duration-300 p-2"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+              </div>
+              <div className="relative h-80 md:h-96 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                <Image
+                  src="/LP11.png"
+                  alt="Clinique Louis Pasteur - Vue 2"
+                  fill
+                  className="object-contain hover:scale-105 transition-transform duration-300 p-2"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+              </div>
             </div>
           </div>
         </div>

@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
+import { Gallery } from '@/components/gallery'
 import { Award, Users, Clock, Heart } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -203,6 +204,9 @@ export default function About() {
             </div>
           </div>
         </section>
+
+        {/* Gallery Section */}
+        <Gallery />
 
         {/* Mission Section */}
         <section className="py-16 md:py-24">
