@@ -28,7 +28,7 @@ export default function MentionsLegalesPage() {
                 <br />
                 Téléphone : <strong>(+237) 674 517 410 / 699 869 159</strong>
                 <br />
-                Email : <strong>cliniquelouispasteur_boko@yahoo.fr</strong>
+                Email : <strong>contact@clinique-louis-pasteur-de-boko.com</strong>
                 <br />
                 Adresse : <strong>Tradex BOKO lieu dit Carrefour St Tropez, Douala</strong>
               </p>
@@ -69,7 +69,7 @@ export default function MentionsLegalesPage() {
               <p>
                 Pour toute question, vous pouvez nous contacter :
                 <br />
-                Email : <strong>cliniquelouispasteur_boko@yahoo.fr</strong>
+                Email : <strong>contact@clinique-louis-pasteur-de-boko.com</strong>
                 <br />
                 Téléphone : <strong>(+237) 674 517 410 / 699 869 159</strong>
               </p>

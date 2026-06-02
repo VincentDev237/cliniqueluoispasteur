@@ -138,7 +138,7 @@ export default function ContactPage() {
                       <Mail className="mt-0.5 text-primary" size={18} />
                       <div>
                         <p className="font-medium text-foreground">Email</p>
-                        <p className="text-muted-foreground">cliniquelouispasteur_boko@yahoo.fr</p>
+                        <p className="text-muted-foreground">contact@clinique-louis-pasteur-de-boko.com</p>
                       </div>
                     </li>
                     <li className="flex items-start gap-3">

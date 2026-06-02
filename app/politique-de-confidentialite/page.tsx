@@ -27,7 +27,7 @@ export default function PolitiqueDeConfidentialitePage() {
               <p>
                 Le site “La Clinique Louis Pasteur de Boko” (le <strong>Site</strong>) est un site de présentation de services
                 médicaux et de contact. Pour toute question relative à vos données, vous pouvez nous écrire à{' '}
-                <strong>cliniquelouispasteur_boko@yahoo.fr</strong>.
+                <strong>contact@clinique-louis-pasteur-de-boko.com</strong>.
               </p>
 
               <h2>2. Données que nous pouvons collecter</h2>
@@ -118,7 +118,7 @@ export default function PolitiqueDeConfidentialitePage() {
                 <strong>suppression</strong>, <strong>opposition</strong> ou <strong>limitation</strong> du traitement.
               </p>
               <p>
-                Pour exercer vos droits, écrivez à <strong>cliniquelouispasteur_boko@yahoo.fr</strong> en précisant votre demande
+                Pour exercer vos droits, écrivez à <strong>contact@clinique-louis-pasteur-de-boko.com</strong> en précisant votre demande
                 et les informations nécessaires pour vous identifier.
               </p>
 
@@ -136,7 +136,7 @@ export default function PolitiqueDeConfidentialitePage() {
 
               <h2>12. Contact</h2>
               <p>
-                Email : <strong>cliniquelouispasteur_boko@yahoo.fr</strong> <br />
+                Email : <strong>contact@clinique-louis-pasteur-de-boko.com</strong> <br />
                 Téléphone : <strong>(+237) 674 517 410 / 699 869 159 </strong>
               </p>
             </div>

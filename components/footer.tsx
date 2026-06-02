@@ -46,7 +46,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <Mail size={18} className="mt-0.5 flex-shrink-0" />
-                <span>cliniquelouispasteur_boko@yahoo.fr</span>
+                <span>contact@clinique-louis-pasteur-de-boko.com</span>
               </li>
             </ul>
           </div>
