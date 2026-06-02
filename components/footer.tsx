@@ -42,7 +42,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2">
                 <Phone size={18} className="mt-0.5 flex-shrink-0" />
-                <span>(+237) 674 517 410 / 699 869 159 </span>
+                <span>(+237) 674 517 410 </span>
               </li>
               <li className="flex items-start gap-2">
                 <Mail size={18} className="mt-0.5 flex-shrink-0" />
