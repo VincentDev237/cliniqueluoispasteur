@@ -135,7 +135,7 @@ export default function About() {
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
               {[
                 {
-                  number: '15+',
+                  number: 'plusieurs',
                   label: 'Années d\'expérience',
                   icon: Clock,
                 },
