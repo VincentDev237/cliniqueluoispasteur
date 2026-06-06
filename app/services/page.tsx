@@ -285,7 +285,7 @@ export default function Services() {
                 Prendre rendez-vous
               </button>
               <button className="border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-primary transition-colors">
-                (+237) 6 99 99 99 99
+                (+237) 674 517 410
               </button>
             </div>
           </div>
