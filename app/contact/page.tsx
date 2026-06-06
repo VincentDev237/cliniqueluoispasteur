@@ -131,7 +131,7 @@ export default function ContactPage() {
                       <Phone className="mt-0.5 text-primary" size={18} />
                       <div>
                         <p className="font-medium text-foreground">Téléphone</p>
-                        <p className="text-muted-foreground">(+237) 674 517 410 / 699 869 159 </p>
+                        <p className="text-muted-foreground">(+237) 674 517 410</p>
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
@@ -165,7 +165,7 @@ export default function ContactPage() {
                     En cas d’urgence vitale, rendez-vous au service d’urgence le plus proche ou appelez les secours.
                   </p>
                   <a
-                    href="tel:+237699999999"
+                    href="tel:+237674517410"
                     className="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-primary/90 transition-colors w-full sm:w-auto"
                   >
                     Appeler la clinique
